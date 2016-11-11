@@ -7,7 +7,7 @@ On the first line of path.txt type the full path to the folder containing the st
 On the second line of path.txt type the full path to a temporary folder.
 **Caution**  All files in this folder will be deleted by the program so be safe.
 
-The GUI is pretty self explanatory:
+The GUI is pretty self explanatory:  
 ![](http://i.imgur.com/hj6aB2k.png)
 
 Select the start/stop date and time, the site, and the counter then click Accept.  The resulting graph will display.
